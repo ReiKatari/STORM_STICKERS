@@ -60,13 +60,13 @@
 
 <div>
 
-**Moderne WinUI-3-Desktop-App fuer die Stapelverarbeitung von Stickern mit Hintergrundentfernung und 512x512-Zuschnitt.**
+**Moderne WinUI-3-Desktop-App für die Stapelverarbeitung von Stickern mit Hintergrundentfernung und 512x512-Zuschnitt.**
 
 - **Intelligente Hintergrundentfernung**: BFS-Flood-Fill von den Raendern und globales Color-Keying mit fein einstellbarer Toleranz.
-- **Automatische Farberkennung**: Automatische Erkennung der Hintergrundfarbe ueber Eckpixel sowie manuelle Pipetten-Auswahl.
+- **Automatische Farberkennung**: Automatische Erkennung der Hintergrundfarbe über Eckpixel sowie manuelle Pipetten-Auswahl.
 - **512x512-Sticker-Anpassung**: Bilineare Skalierung und exakte Zentrierung auf einer transparenten Leinwand ohne Verzerrung der Proportionen.
 - **Stapelverarbeitung und Drag & Drop**: Dateien und Ordner per Drag & Drop einreihen, mit Echtzeit-Vorschau und individuellen Einstellungen pro Datei.
-- **Taskleisten- und Tray-Integration**: Minimierung in den Infobereich ueber H.NotifyIcon.WinUI sowie eigenstaendiges Self-Contained-Paket.
+- **Taskleisten- und Tray-Integration**: Minimierung in den Infobereich über H.NotifyIcon.WinUI sowie eigenstaendiges Self-Contained-Paket.
 
 Laden Sie `Setup.exe` oder `Portable.zip` aus den GitHub Releases herunter oder kompilieren Sie das Projekt mit `dotnet build -c Release`.
 
